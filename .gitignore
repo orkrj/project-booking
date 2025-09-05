@@ -40,6 +40,7 @@ data
 
 task.md
 todo.md
+temp.md
 
 # Created by https://www.toptal.com/developers/gitignore/api/intellij+all,gradle
 # Edit at https://www.toptal.com/developers/gitignore?templates=intellij+all,gradle
